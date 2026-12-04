@@ -19,7 +19,7 @@
 
 ## 👨‍💻 About Me
 
-Hello! I'm **Ipsal S Kunak**, an Information Systems student from Indonesia 🇮🇩 with an interest in web development and software engineering.
+Hello! I'm **Ipsal S Kunak**, an Information Systems student from Universitas Teknologi Digital Indonesia with an interest in web development and Data engineering.
 
 I enjoy learning how technology works and turning ideas into functional digital solutions.
 
