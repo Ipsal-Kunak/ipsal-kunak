@@ -42,7 +42,7 @@ I enjoy learning how technology works and turning ideas into functional digital 
 
 ### Frameworks & Libraries
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=laravel,vue,react,vite,bootstrap,tailwind" />
+  <img src="https://skillicons.dev/icons?i=laravel,vue,react" />
 </p>
 
 ### Database & Development Tools
